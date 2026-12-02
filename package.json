@@ -1,0 +1,27 @@
+{
+  "name": "joi-zubeen-da-radio",
+  "version": "1.0.0",
+  "description": "Zubeen Da Radio - A fan-made radio player",
+  "main": "index.html",
+  "scripts": {
+    "build": "esbuild analytics.js --bundle --outfile=analytics.bundle.js --format=iife",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devrajx15-byte/joi-zubeen-da-radio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/devrajx15-byte/joi-zubeen-da-radio/issues"
+  },
+  "homepage": "https://github.com/devrajx15-byte/joi-zubeen-da-radio#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
